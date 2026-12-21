@@ -11,6 +11,7 @@ IT Specialist based in Ireland. I build and run the systems a business works on 
 ## Projects
 | Project | What it does | Built with |
 |---|---|---|
+| [Deshi Dokan e-commerce website](https://deshidokan.ie) | Online grocery shop with customer accounts, delivery slots, card payments and an admin area | Python, Flask, SQLite, Stripe |
 | [Warehouse Order-to-Delivery](https://github.com/Taohidulhasan/warehouse-order-to-delivery) | Phone apps for warehouse pickers and van drivers, from order to delivery | JavaScript, n8n, REST |
 | [Boss Assistant](https://github.com/Taohidulhasan/boss-assistant) | Email, WhatsApp and voice assistant that prepares replies for approval | Node.js, SQLite, Kotlin |
 | [Purchase Desk](https://github.com/Taohidulhasan/sage50-purchase-desk) | Purchasing server that reads a nightly copy of Sage 50 and builds purchase orders | Python, SQLite |
